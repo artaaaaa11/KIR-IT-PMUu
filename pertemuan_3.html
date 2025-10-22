@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Kedai Borcelle</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff8f0;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      margin-top: 30px;
+      color: #2b2b2b;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 20px;
+      margin-top: 4px;
+      color: #444;
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin: 60px auto;
+      max-width: 1000px;
+      padding: 0 20px;
+    }
+
+    .menu-item {
+      position: relative;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.05);
+    }
+
+    .menu-item img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 6px solid #ffb84d;
+    }
+
+    .menu-item h3 {
+      margin: 16px 0 8px;
+      font-size: 18px;
+      color: #333;
+    }
+
+    .price-tag {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: #b3541e;
+      color: #fff;
+      border-radius: 50%;
+      width: 55px;
+      height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      text-align: center;
+      color: #b3541e;
+      font-weight: 500;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Menu</h1>
+    <p>Kedai Borcelle</p>
+  </header>
+
+  <div class="menu-container">
+    <div class="menu-item">
+      <span class="price-tag">15K</span>
+      <img src="https://images.unsplash.com/photo-1604908177522-0b6f0f9b9f32?auto=format&fit=crop&w=800&q=60" alt="Ketoprak">
+      <h3>Ketoprak</h3>
+    </div>
+
+    <div class="menu-item">
+      <span class="price-tag">15K</span>
+      <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=60" alt="Batagor">
+      <h3>Batagor</h3>
+    </div>
+
+    <div class="menu-item">
+      <span class="price-tag">15K</span>
+      <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=60" alt="Siomay">
+      <h3>Siomay</h3>
+    </div>
+
+    <div class="menu-item">
+      <span class="price-tag">15K</span>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Nasi_Goreng_Indonesian_Fried_Rice.jpg" alt="Nasi Goreng" class="menu-img">
+    </div>
+  </div>
+
+  <footer>
+    www.reallygreatsite.com
+  </footer>
+
+</body>
+</html>
